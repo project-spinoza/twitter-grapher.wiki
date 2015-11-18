@@ -47,4 +47,24 @@
 |}
 
 <br>
+<h4><code>5. MS_JAN_END_2016</code> CODE REVISION&CLEANING</h4>
+{|
+|No. || Title || Desc || Status
+|-
+|5.1 || Code Review || Code revision || P
+|-
+|5.2 || Code Cleaning & improvement|| Cleaning code and looking for possible improvements || P
+|}
+
+<br>
+<h4><code>6. MS_FEB_MID_2016</code> CODE TESTING&TEST CASES</h4>
+{|
+|No. || Title || Desc || Status
+|-
+|6.1 || Testing || Testing application functionality || P
+|-
+|6.2 || Test cases|| writing test cases || P
+|}
+
+<br>
 &laquo; [[Official Documentation| http://openspinoza.org]]
