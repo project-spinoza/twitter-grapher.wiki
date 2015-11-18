@@ -1,6 +1,6 @@
 # twitter-grapher milestone
 
-<h4>TSAK DEVELOPMENT</h4>
+<h4>TWITTER GRAPHER DEVELOPMENT</h4>
 <h4>1. Initial Version</h4>
 {|
 |No. || Title || Usage || Status
@@ -25,13 +25,25 @@
 {|
 |No. || Title || Desc || Status
 |-
-|2. 1 || GraphML|| Adding GraphML support as a data format || P
+|3. 1 || GraphML|| Adding GraphML support as a data format || P
 |-
-|2. 2 || CSV|| Adding CSV support as a data format || P
+|3. 2 || CSV|| Adding CSV support as a data format || P
 |-
-|2. 3 || SigmaJs|| Adding SigmaJs support as a data format || P
+|3. 3 || SigmaJs|| Adding SigmaJs support as a data format || P
 |-
-|2. 4 || All Gephi Formats|| Integrating all gephi graph formats || P
+|3. 4 || All Gephi Formats|| Integrating all gephi graph formats || P
+|}
+
+<br>
+<h4><code>4. MS_JAN_MID_2016</code> LAYOUT CONTROLS</h4>
+{|
+|No. || Title || Desc || Status
+|-
+|4. 1 || Nodes, Edges Layouts || front-end nodes, edges layout controls || P
+|-
+|4. 2 || Graph Filters|| Graph filters based on different attributes || P
+|-
+|4. 3 || Layout Algorithms|| Adding controls for applying different alogrithms on graph layout  || P
 |}
 
 <br>
