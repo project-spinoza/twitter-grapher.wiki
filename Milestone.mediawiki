@@ -67,4 +67,4 @@
 |}
 
 <br>
-&laquo; [[Official Documentation| http://openspinoza.org]]
+&laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
