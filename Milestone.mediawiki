@@ -39,11 +39,11 @@
 {|
 |No. || Title || Desc || Status
 |-
-|4. 1 || Nodes, Edges Layouts || front-end nodes, edges layout controls || P
+|4.1 || Nodes, Edges Layouts || UI controls for nodes, edges layouts || P
 |-
-|4. 2 || Graph Filters|| Graph filters based on different attributes || P
+|4.2 || Graph Filters|| UI controls for Graph filters based on different attributes || P
 |-
-|4. 3 || Layout Algorithms|| Adding controls for applying different alogrithms on graph layout  || P
+|4.3 || Layout Algorithms|| UI controls for applying different alogrithms on graph layout  || P
 |}
 
 <br>
