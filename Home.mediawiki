@@ -4,7 +4,7 @@
 The purpose of this project is to allow a user to visualize large set of data from multiple data sources.
 
 <h3> License</h3>
-The code is licensed using the [[Apache License Version 2.0| http://www.apache.org/licenses/LICENSE-2.0]].
-
-<li>[[Milestone| https://github.com/project-spinoza/twitter-grapher/wiki/Milestone]]</li>
-<li>[[Documentation| http://openspinoza.org/twittergrapher/home]]</li>
+The code is licensed using the [[Apache License Version 2.0| http://www.apache.org/licenses/LICENSE-2.0]]
+<br>
+[[Milestone| https://github.com/project-spinoza/twitter-grapher/wiki/Milestone]]<br>
+[[Documentation| http://openspinoza.org/twittergrapher/home]]
