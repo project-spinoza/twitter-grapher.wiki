@@ -12,7 +12,7 @@
 {|
 |No. || Title || Desc || Status
 |-
-|2. 1 || Elasticsearch || Adding elasticserch support as a data source || P
+|2. 1 || Elasticsearch || Adding elasticserch support as a data source || In Progress
 |-
 |2. 2 || MongoDB|| Adding MongoDB support as a data source || P
 |-
