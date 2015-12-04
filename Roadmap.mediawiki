@@ -24,13 +24,17 @@
 {|
 |No. || Title || Desc || Status
 |-
-|3. 1 || GraphML|| Adding GraphML support as a data format || P
+|3. 1 || Clean up|| Code Clean Up || In Progress
 |-
-|3. 2 || CSV|| Adding CSV support as a data format || P
+|3. 2 || Test Cases|| Write Test Cases || P
 |-
-|3. 3 || SigmaJs|| Adding SigmaJs support as a data format || P
+|3. 3 || GraphML|| Adding GraphML support as a data format || P
 |-
-|3. 4 || All Gephi Formats|| Integrating all gephi graph formats || P
+|3. 4 || CSV|| Adding CSV support as a data format || P
+|-
+|3. 5 || SigmaJs|| Adding SigmaJs support as a data format || P
+|-
+|3. 6 || All Gephi Formats|| Integrating all gephi graph formats || P
 |}
 
 <br>
