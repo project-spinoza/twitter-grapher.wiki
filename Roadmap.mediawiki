@@ -12,11 +12,11 @@
 {|
 |No. || Title || Desc || Status
 |-
-|2. 1 || Elasticsearch || Adding elasticserch support as a data source || In Progress
+|2. 1 || Elasticsearch || Adding elasticserch support as a data source || Done
 |-
-|2. 2 || MongoDB|| Adding MongoDB support as a data source || P
+|2. 2 || MongoDB|| Adding MongoDB support as a data source || Done
 |-
-|2. 3 || MySQL|| Adding MySQL support as a data source || P
+|2. 3 || MySQL|| Adding MySQL support as a data source || Done
 |}
 
 <br>
