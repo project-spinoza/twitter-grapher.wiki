@@ -26,21 +26,17 @@
 |-
 |3. 1 || Clean up|| Code Clean Up || In Progress
 |-
-|3. 2 || Test Cases|| Write Test Cases || P
+|3. 2 || GraphML|| Adding GraphML support as a data format || Done
 |-
-|3. 3 || GraphML|| Adding GraphML support as a data format || Done
+|3. 3 || GEXF|| Adding GEXFsupport as a data format || Done
 |-
-|3. 4 || GEXF|| Adding GEXFsupport as a data format || Done
+|3. 4 || DOT|| Adding DOT support as a data format || Done
 |-
-|3. 5 || DOT|| Adding DOT support as a data format || Done
-|-
-|3. 6 || GDF|| Adding GDF support as a data format || Done
+|3. 5 || GDF|| Adding GDF support as a data format || Done
 |-
 |3. 6 || CSV|| Adding CSV support as a data format || Done
 |-
-|3. 7 || SigmaJs|| Adding SigmaJs support as a data format || P
-|-
-|3. 8 || All Gephi Formats|| Integrating all gephi graph formats || Done
+|3. 7 || All Gephi Formats|| Integrating all gephi graph formats || Done
 |}
 
 <br>
@@ -48,11 +44,11 @@
 {|
 |No. || Title || Desc || Status
 |-
-|4.1 || Nodes, Edges Layouts || UI controls for nodes, edges layouts || P
+|4.1 || Nodes, Edges Layouts || UI controls for nodes, edges layouts || Done
 |-
-|4.2 || Graph Filters|| UI controls for Graph filters based on different attributes || P
+|4.2 || Graph Filters|| UI controls for Graph filters based on different attributes || Done
 |-
-|4.3 || Layout Algorithms|| UI controls for applying different alogrithms on graph layout  || P
+|4.3 || Layout Algorithms|| UI controls for applying different alogrithms on graph layout  || Done
 |}
 
 <br>
