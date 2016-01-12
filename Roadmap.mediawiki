@@ -71,6 +71,12 @@
 |6.1 || Testing || Testing application functionality || P
 |-
 |6.2 || Test cases|| writing test cases || P
+|-
+|6.3 || finalizing Twitter grapher || P
+|-
+|6.4 || Releasing as a pre-release of GSAK || P
+|-
+|6.5 || Move from twitter-grapher go GSAK || P
 |}
 
 <br>
