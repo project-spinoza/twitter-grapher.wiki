@@ -72,11 +72,11 @@
 |-
 |6.2 || Test cases|| writing test cases || P
 |-
-|6.3 || finalizing Twitter grapher || P
+|6.3 || finalizing || finalizing Twitter grapher || P
 |-
-|6.4 || Releasing as a pre-release of [[GSAK| https://github.com/project-spinoza/gephi-swiss-army-knife]] || P
+|6.4 || pre-release || Releasing as a pre-release of [[GSAK| https://github.com/project-spinoza/gephi-swiss-army-knife]] || P
 |-
-|6.5 || Move from twitter-grapher to [[GSAK| https://github.com/project-spinoza/gephi-swiss-army-knife]] || P
+|6.5 || Switching || Move from twitter-grapher to [[GSAK| https://github.com/project-spinoza/gephi-swiss-army-knife]] || P
 |}
 
 <br>
